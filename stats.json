@@ -1,7 +1,7 @@
 {
- "built_utc": "2026-12-06T08:37:28Z",
+ "built_utc": "2026-12-07T09:32:49Z",
  "per_source": {
-  "johnshall": 56299,
+  "johnshall": 56638,
   "antiad": 101200,
   "awavenue": 997,
   "huijingfei": 1266,
@@ -15,7 +15,7 @@
   "user": 0
  },
  "absorbed": 1080,
- "total_rendered": 113298,
+ "total_rendered": 113637,
  "whitelist": 0,
  "rewrites": 47,
  "mitm_hosts": 37,
@@ -32,7 +32,7 @@
  },
  "quality_passed": true,
  "input_sha256": {
-  "johnshall": "4613b55f6867a4ad41eaaf072770325ac362c9db80f1adcd681394c5b9f36db7",
+  "johnshall": "9e543fec06f8b281f216cc8ae9bdfc6740cbf4cfe093503f55897cefbdde6f80",
   "antiad": "dfab428f18acddbb0af766027a415cf38de5013b8ae52ee96e50f656b6a275cd",
   "awavenue": "6d280dbbb091b4f91ec2dcd8cc7645e187b9fbe7ef0307aaf927a570e56e363e",
   "huijingfei": "9f134f4029d846eacca3091a80d09586ca038f146cb25326a64958635331ab68",
